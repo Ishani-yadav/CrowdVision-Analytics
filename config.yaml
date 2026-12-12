@@ -1,0 +1,87 @@
+
+video:
+  input: input/video.mp4
+  output: output/tracked_video.mp4
+  events_json: output/events.json
+  events_csv: output/events.csv
+  dwell_summary: output/dwell_summary.json
+  tracks_summary: output/tracks_summary.json
+
+model:
+  weights: yolo11m-pose.pt
+  tracker: bytetrack_custom.yaml
+  imgsz: 1280
+  conf: 0.15
+  iou: 0.5
+  stride: 1
+  min_hits: 5
+  max_det: 300
+
+  filter_boxes: true
+  min_h_frac: 0.04
+  max_h_frac: 0.70
+  min_aspect: 0.45
+  max_aspect: 5.5
+
+  stitch:
+    max_gap: 4.0
+    base_radius_bh: 0.6
+    speed_bh: 0.8
+    max_appearance: 0.55
+    size_ratio: [0.6, 1.7]
+    ambiguity_margin: 0.12
+
+  ignore_regions: []
+
+zones:
+  coordinates: normalized
+  min_frames_to_switch: 3
+  lost_timeout_sec: 1.5
+
+  polygons:
+    - name: "Zone A"
+      color: [0, 255, 255]
+      points:
+        - [0.004, 0.097]
+        - [0.476, 0.117]
+        - [0.482, 0.938]
+        - [0.011, 0.957]
+
+    - name: "Zone B"
+      color: [80, 80, 255]
+      points:
+        - [0.511, 0.098]
+        - [0.973, 0.096]
+        - [0.993, 0.936]
+        - [0.504, 0.937]
+
+trails:
+  length: 40
+  smooth_window: 5
+
+actions:
+  kp_conf: 0.4
+  min_box_height_px: 50
+  smooth_window: 20
+  min_hold_frames: 10
+  warmup_frames: 8
+
+  walk_speed_bh_per_sec: 0.25
+  loiter_seconds: 5
+  loiter_radius_bh: 0.8
+  speed_window_sec: 0.5
+
+  enable_sitting: false
+  sitting_ratio: 0.35
+  enable_reaching: false
+  hand_raise_margin: 0.10
+
+logging:
+  include_event_type: true
+
+display:
+  box_style: modern
+  zones: outline
+  skeleton: clean
+  show_trails: true
+  show_unconfirmed: false

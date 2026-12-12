@@ -1,0 +1,867 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrowdVision Analytics</title>
+
+<style>
+:root {
+    --bg: #f4f6fb;
+    --panel: #ffffff;
+    --text: #182235;
+    --muted: #6c778c;
+    --line: #e4e8f0;
+    --accent: #586be8;
+    --soft: #eef0ff;
+}
+
+[data-theme="dark"] {
+    --bg: #101522;
+    --panel: #192235;
+    --text: #edf1ff;
+    --muted: #a4afc5;
+    --line: #2b3850;
+    --accent: #9aa8ff;
+    --soft: #283252;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, sans-serif;
+}
+
+header {
+    padding: 22px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 { margin: 0; font-size: 25px; }
+h2 { font-size: 16px; margin: 0 0 15px; }
+
+.subtitle, .muted {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+main {
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 28px 35px;
+}
+
+.grid {
+    display: grid;
+    gap: 16px;
+}
+
+.metrics {
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 16px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+    min-width: 0;
+}
+
+.metric-value {
+    font-size: 27px;
+    font-weight: 750;
+    margin-top: 5px;
+}
+
+.metric-label {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.top {
+    grid-template-columns: 1.35fr 0.9fr;
+}
+
+video {
+    width: 100%;
+    max-height: 460px;
+    display: block;
+    background: #080b12;
+    border-radius: 9px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+input, select, button {
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--text);
+    font: inherit;
+}
+
+button { cursor: pointer; }
+
+.event-list {
+    height: 360px;
+    overflow-y: auto;
+}
+
+.event {
+    display: grid;
+    grid-template-columns: 75px 1fr auto;
+    gap: 9px;
+    padding: 11px 5px;
+    border-bottom: 1px solid var(--line);
+    cursor: pointer;
+}
+
+.event:hover { background: var(--soft); }
+
+.event-time {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.event-title { font-weight: 650; }
+
+.event-sub {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.tag {
+    background: var(--soft);
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    height: fit-content;
+}
+
+.timeline-card { margin-top: 16px; }
+
+.timeline {
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.track-row {
+    display: grid;
+    grid-template-columns: 85px 1fr 55px;
+    align-items: center;
+    gap: 10px;
+    margin: 9px 0;
+}
+
+.track-label {
+    color: var(--muted);
+    cursor: pointer;
+    font-weight: 650;
+}
+
+.track-label.selected { color: var(--accent); }
+
+.track-bar {
+    height: 18px;
+    background: var(--bg);
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.track-segment {
+    height: 100%;
+    position: absolute;
+    border-radius: 4px;
+}
+
+.track-duration {
+    text-align: right;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.lower {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 16px;
+}
+
+.bars {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.bar-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 60px;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.bar-track {
+    height: 10px;
+    background: var(--bg);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.bar-value {
+    color: var(--muted);
+    text-align: right;
+}
+
+.legend {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 13px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.empty {
+    padding: 20px;
+    color: var(--muted);
+    text-align: center;
+}
+
+@media(max-width: 900px) {
+    .top, .lower { grid-template-columns: 1fr; }
+    .metrics { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 550px) {
+    header { flex-direction: column; align-items: flex-start; }
+    main { padding: 0 14px 25px; }
+    .filters { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>◉ CrowdVision <span style="font-weight:400">Analytics</span></h1>
+        <div class="subtitle">
+            People Tracking · Zone Monitoring · Action Insights
+        </div>
+    </div>
+
+    <div>
+        <span id="status" class="muted">Loading data...</span>
+        <button id="themeBtn">☾ Dark Mode</button>
+    </div>
+</header>
+
+<main>
+
+    <!-- SUMMARY METRICS -->
+    <section class="grid metrics">
+
+        <div class="card">
+            <div class="metric-label">Tracked People / IDs</div>
+            <div class="metric-value" id="totalPeople">—</div>
+        </div>
+
+        <div class="card">
+            <div class="metric-label">Total Events</div>
+            <div class="metric-value" id="totalEvents">—</div>
+        </div>
+
+        <div class="card">
+            <div class="metric-label">Video Duration</div>
+            <div class="metric-value" id="duration">—</div>
+        </div>
+
+        <div class="card">
+            <div class="metric-label">Recorded Dwell Time</div>
+            <div class="metric-value" id="dwell">—</div>
+        </div>
+
+    </section>
+
+    <!-- VIDEO AND EVENT EXPLORER -->
+    <section class="grid top">
+
+        <div class="card">
+            <h2>Processed Video</h2>
+
+            <video id="video" controls preload="metadata">
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <p class="muted">
+                Click an event or person timeline to jump to that moment.
+            </p>
+
+            <span id="videoClock" class="muted">00:00 / 00:00</span>
+        </div>
+
+        <div class="card">
+            <h2>Event Explorer</h2>
+
+            <div class="filters">
+                <input id="personFilter" placeholder="Person ID">
+
+                <select id="zoneFilter">
+                    <option value="">All Zones</option>
+                </select>
+
+                <select id="actionFilter">
+                    <option value="">All Actions</option>
+                </select>
+
+                <select id="eventFilter">
+                    <option value="">All Event Types</option>
+                </select>
+            </div>
+
+            <div id="eventList" class="event-list">
+                <div class="empty">Loading events...</div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PERSON TIMELINE -->
+    <section class="card timeline-card">
+
+        <h2>Person Presence Timeline</h2>
+
+        <p class="muted">
+            Click a person ID to filter events.
+            Click their timeline bar to seek the video.
+        </p>
+
+        <button id="clearPerson">Clear Selection</button>
+
+        <div id="timeline" class="timeline"></div>
+
+        <div id="legend" class="legend"></div>
+
+    </section>
+
+    <!-- ANALYTICS -->
+    <section class="grid lower">
+
+        <div class="card">
+            <h2>Zone Dwell Analytics</h2>
+            <div id="zoneChart" class="bars"></div>
+        </div>
+
+        <div class="card">
+            <h2>Action Distribution</h2>
+            <div id="actionChart" class="bars"></div>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Load actual generated project data -->
+<script src="data.js"></script>
+
+<script>
+(() => {
+
+    const $ = id => document.getElementById(id);
+
+    const data = window.CV;
+
+    const state = {
+        events: [],
+        tracks: [],
+        duration: 0,
+        selectedPerson: null
+    };
+
+    const video = $("video");
+
+    function toSeconds(timestamp) {
+        return String(timestamp || "0")
+            .split(":")
+            .reduce((total, part) => total * 60 + Number(part), 0);
+    }
+
+    function formatTime(seconds) {
+        seconds = Math.max(0, Math.floor(seconds || 0));
+
+        return (
+            String(Math.floor(seconds / 60)).padStart(2, "0") +
+            ":" +
+            String(seconds % 60).padStart(2, "0")
+        );
+    }
+
+    function seekVideo(seconds) {
+        video.currentTime = Math.max(
+            0,
+            Math.min(seconds, video.duration || state.duration)
+        );
+
+        video.play().catch(() => {});
+    }
+
+    function escapeHTML(value) {
+        return String(value ?? "").replace(/[&<>"']/g, char => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        })[char]);
+    }
+
+    function fillDropdown(id, values) {
+        const dropdown = $(id);
+
+        values.forEach(value => {
+            const option = document.createElement("option");
+            option.value = value;
+            option.textContent = value;
+            dropdown.appendChild(option);
+        });
+    }
+
+    // FILTER EVENTS
+    function getFilteredEvents() {
+
+        const person = $("personFilter").value.trim();
+        const zone = $("zoneFilter").value;
+        const action = $("actionFilter").value;
+        const eventType = $("eventFilter").value;
+
+        return state.events.filter(event => {
+
+            return (
+                (!person || String(event.track_id) === person) &&
+                (!state.selectedPerson ||
+                    String(event.track_id) === String(state.selectedPerson)) &&
+                (!zone || event.zone === zone) &&
+                (!action || event.action === action) &&
+                (!eventType || event.event === eventType)
+            );
+
+        });
+    }
+
+    // EVENT LOG
+    function renderEvents() {
+
+        const container = $("eventList");
+        container.innerHTML = "";
+
+        const events = getFilteredEvents()
+            .slice()
+            .sort((a, b) =>
+                toSeconds(b.timestamp) - toSeconds(a.timestamp)
+            );
+
+        if (!events.length) {
+            container.innerHTML =
+                '<div class="empty">No matching events found.</div>';
+            return;
+        }
+
+        events.slice(0, 600).forEach(event => {
+
+            const row = document.createElement("div");
+            row.className = "event";
+
+            row.innerHTML = `
+                <span class="event-time">
+                    ${escapeHTML(event.timestamp)}
+                </span>
+
+                <span>
+                    <span class="event-title">
+                        Person ${escapeHTML(event.track_id)}
+                        · ${escapeHTML(event.event)}
+                    </span>
+
+                    <span class="event-sub">
+                        ${escapeHTML(event.zone)}
+                        · ${escapeHTML(event.action)}
+                        · Dwell ${Number(event.dwell_time_sec || 0).toFixed(1)}s
+                    </span>
+                </span>
+
+                <span class="tag">
+                    ${escapeHTML(event.action)}
+                </span>
+            `;
+
+            row.onclick = () => {
+                seekVideo(toSeconds(event.timestamp));
+            };
+
+            container.appendChild(row);
+
+        });
+    }
+
+    // PERSON TIMELINE
+    function renderTimeline() {
+
+        const container = $("timeline");
+        container.innerHTML = "";
+
+        state.tracks.forEach(track => {
+
+            const row = document.createElement("div");
+            row.className = "track-row";
+
+            const label = document.createElement("div");
+
+            label.className =
+                "track-label" +
+                (String(state.selectedPerson) === track.id
+                    ? " selected"
+                    : "");
+
+            label.textContent = "Person " + track.id;
+
+            label.onclick = () => {
+
+                state.selectedPerson =
+                    state.selectedPerson === track.id
+                        ? null
+                        : track.id;
+
+                $("personFilter").value = "";
+
+                renderTimeline();
+                renderEvents();
+            };
+
+            const bar = document.createElement("div");
+            bar.className = "track-bar";
+
+            const segment = document.createElement("div");
+            segment.className = "track-segment";
+
+            segment.style.left =
+                (100 * track.first / state.duration) + "%";
+
+            segment.style.width =
+                Math.max(
+                    0.4,
+                    100 * (track.last - track.first) / state.duration
+                ) + "%";
+
+            segment.style.background =
+                String(state.selectedPerson) === track.id
+                    ? "var(--accent)"
+                    : "#8794b8";
+
+            bar.appendChild(segment);
+
+            bar.title =
+                `Person ${track.id}: ${formatTime(track.first)} – ${formatTime(track.last)}`;
+
+            bar.onclick = () => seekVideo(track.first);
+
+            const duration = document.createElement("div");
+            duration.className = "track-duration";
+
+            duration.textContent =
+                (track.last - track.first).toFixed(1) + "s";
+
+            row.append(label, bar, duration);
+            container.appendChild(row);
+
+        });
+    }
+
+    // BAR CHARTS
+    function renderBars(containerId, items, colorFunction, suffix = "") {
+
+        const container = $(containerId);
+        container.innerHTML = "";
+
+        const maxValue = Math.max(
+            1,
+            ...items.map(item => item.value)
+        );
+
+        if (!items.length) {
+            container.innerHTML =
+                '<div class="empty">No data available.</div>';
+            return;
+        }
+
+        items.slice(0, 10).forEach(item => {
+
+            const row = document.createElement("div");
+            row.className = "bar-row";
+
+            row.innerHTML = `
+                <span>${escapeHTML(item.label)}</span>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="
+                         width:${100 * item.value / maxValue}%;
+                         background:${colorFunction(item)};
+                         ">
+                    </div>
+                </div>
+
+                <span class="bar-value">
+                    ${item.value.toFixed(1)}${suffix}
+                </span>
+            `;
+
+            container.appendChild(row);
+
+        });
+    }
+
+    // ANALYTICS
+    function renderCharts() {
+
+        const zoneTotals = {};
+
+        state.events.forEach(event => {
+
+            if (
+                event.zone &&
+                event.zone !== "None" &&
+                Number(event.dwell_time_sec) > 0
+            ) {
+                zoneTotals[event.zone] =
+                    (zoneTotals[event.zone] || 0) +
+                    Number(event.dwell_time_sec);
+            }
+
+        });
+
+        const zoneColors = {};
+
+        (data.zones || []).forEach(zone => {
+            zoneColors[zone.name] = zone.color;
+        });
+
+        const zones = Object.entries(zoneTotals)
+            .map(([label, value]) => ({ label, value }))
+            .sort((a, b) => b.value - a.value);
+
+        renderBars(
+            "zoneChart",
+            zones,
+            item => zoneColors[item.label] || "#8794b8",
+            "s"
+        );
+
+        const actionCounts = {};
+
+        state.events
+            .filter(event => event.event === "action_change")
+            .forEach(event => {
+
+                actionCounts[event.action] =
+                    (actionCounts[event.action] || 0) + 1;
+
+            });
+
+        const actions = Object.entries(actionCounts)
+            .map(([label, value]) => ({ label, value }))
+            .sort((a, b) => b.value - a.value);
+
+        renderBars(
+            "actionChart",
+            actions,
+            () => "#6579e8",
+            " events"
+        );
+    }
+
+    // INITIALIZE DASHBOARD
+    function initializeDashboard() {
+
+        if (!data || !Array.isArray(data.events)) {
+            throw new Error(
+                "Could not load window.CV.events from dashboard/data.js"
+            );
+        }
+
+        state.events = data.events;
+
+        state.duration =
+            Number(data.meta?.duration) ||
+            Math.max(
+                1,
+                ...state.events.map(e => toSeconds(e.timestamp))
+            );
+
+        // Build track ranges from actual event timestamps
+        const trackMap = {};
+
+        state.events.forEach(event => {
+
+            const id = String(event.track_id);
+            const time = toSeconds(event.timestamp);
+
+            if (!trackMap[id]) {
+                trackMap[id] = {
+                    id,
+                    first: time,
+                    last: time
+                };
+            } else {
+                trackMap[id].first =
+                    Math.min(trackMap[id].first, time);
+
+                trackMap[id].last =
+                    Math.max(trackMap[id].last, time);
+            }
+
+        });
+
+        state.tracks = Object.values(trackMap)
+            .sort((a, b) => Number(a.id) - Number(b.id));
+
+        // Summary metrics
+        $("totalPeople").textContent = state.tracks.length;
+        $("totalEvents").textContent = state.events.length;
+        $("duration").textContent = formatTime(state.duration);
+
+        const totalDwell = state.events.reduce(
+            (sum, event) =>
+                sum + Math.max(0, Number(event.dwell_time_sec) || 0),
+            0
+        );
+
+        $("dwell").textContent = totalDwell.toFixed(1) + "s";
+
+        fillDropdown(
+            "zoneFilter",
+            [...new Set(state.events.map(e => e.zone))]
+                .filter(z => z && z !== "None")
+                .sort()
+        );
+
+        fillDropdown(
+            "actionFilter",
+            [...new Set(state.events.map(e => e.action))]
+                .filter(Boolean)
+                .sort()
+        );
+
+        fillDropdown(
+            "eventFilter",
+            [...new Set(state.events.map(e => e.event))]
+                .filter(Boolean)
+                .sort()
+        );
+
+        $("legend").innerHTML = (data.zones || [])
+            .map(zone => `
+                <span>
+                    <i class="dot" style="background:${escapeHTML(zone.color)}"></i>
+                    ${escapeHTML(zone.name)}
+                </span>
+            `).join("");
+
+        renderEvents();
+        renderTimeline();
+        renderCharts();
+
+        $("status").textContent =
+            "Data loaded · " + state.tracks.length + " IDs";
+    }
+
+    // FILTER EVENTS
+    [
+        "personFilter",
+        "zoneFilter",
+        "actionFilter",
+        "eventFilter"
+    ].forEach(id => {
+        $(id).addEventListener("input", renderEvents);
+    });
+
+    // CLEAR PERSON FILTER
+    $("clearPerson").onclick = () => {
+
+        state.selectedPerson = null;
+        $("personFilter").value = "";
+
+        renderTimeline();
+        renderEvents();
+    };
+
+    // DARK / LIGHT THEME
+    $("themeBtn").onclick = () => {
+
+        const dark =
+            document.documentElement.dataset.theme !== "dark";
+
+        document.documentElement.dataset.theme =
+            dark ? "dark" : "light";
+
+        $("themeBtn").textContent =
+            dark ? "☀ Light Mode" : "☾ Dark Mode";
+    };
+
+    // VIDEO CLOCK
+    video.addEventListener("timeupdate", () => {
+
+        $("videoClock").textContent =
+            formatTime(video.currentTime) +
+            " / " +
+            formatTime(video.duration || state.duration);
+
+    });
+
+    // START
+    try {
+        initializeDashboard();
+    } catch (error) {
+
+        $("status").textContent = "Data loading error";
+
+        $("eventList").innerHTML =
+            `<div class="empty">${escapeHTML(error.message)}</div>`;
+
+        console.error(error);
+    }
+
+})();
+</script>
+
+</body>
+</html>
