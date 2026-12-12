@@ -1,0 +1,5194 @@
+[
+  {
+    "timestamp": "00:00:00.64",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:00.68",
+    "track_id": 3,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:00.80",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:00.84",
+    "track_id": 1,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:00.84",
+    "track_id": 2,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:00.84",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:00.84",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:00.84",
+    "track_id": 6,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:00.92",
+    "track_id": 7,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.00",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.24",
+    "track_id": 10,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:01.36",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:01.44",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.48",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:01.56",
+    "track_id": 6,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.56",
+    "track_id": 10,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:01.56",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:01.60",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.60",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:01.64",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.72",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:01.72",
+    "track_id": 10,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.3,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:01.84",
+    "track_id": 5,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:01.96",
+    "track_id": 12,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:02.16",
+    "track_id": 11,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:02.16",
+    "track_id": 12,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:02.32",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:02.40",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:02.40",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:02.52",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:02.64",
+    "track_id": 10,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:02.64",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:02.72",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:02.76",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:02.84",
+    "track_id": 3,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:02.88",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:02.88",
+    "track_id": 12,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:03.08",
+    "track_id": 15,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.08",
+    "track_id": 13,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.20",
+    "track_id": 16,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:03.20",
+    "track_id": 15,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:03.32",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.40",
+    "track_id": 16,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.44",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:03.52",
+    "track_id": 12,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.60",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 2.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.68",
+    "track_id": 15,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.5,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.76",
+    "track_id": 15,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:03.76",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.76",
+    "track_id": 17,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:03.84",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:03.92",
+    "track_id": 20,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:03.96",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:04.04",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.04",
+    "track_id": 3,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.12",
+    "track_id": 20,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.12",
+    "track_id": 3,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:04.36",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.44",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:04.48",
+    "track_id": 21,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.64",
+    "track_id": 12,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:04.68",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.84",
+    "track_id": 17,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:04.88",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:04.88",
+    "track_id": 4,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:04.92",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:05.00",
+    "track_id": 15,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:05.04",
+    "track_id": 15,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:05.08",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:05.08",
+    "track_id": 21,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:05.08",
+    "track_id": 22,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:05.12",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:05.28",
+    "track_id": 22,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:05.32",
+    "track_id": 12,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:05.64",
+    "track_id": 7,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:05.72",
+    "track_id": 4,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:05.76",
+    "track_id": 1,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.00",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.12",
+    "track_id": 9,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:06.12",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:06.24",
+    "track_id": 20,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:06.28",
+    "track_id": 22,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:06.28",
+    "track_id": 7,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.44",
+    "track_id": 22,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:06.60",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:06.68",
+    "track_id": 23,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:06.84",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.84",
+    "track_id": 11,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.88",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.88",
+    "track_id": 23,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.92",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:06.92",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:07.12",
+    "track_id": 10,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.16",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:07.20",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:07.32",
+    "track_id": 15,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:07.40",
+    "track_id": 23,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:07.40",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.56",
+    "track_id": 23,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.60",
+    "track_id": 11,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.64",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.68",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:07.72",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:07.72",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:07.92",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:08.32",
+    "track_id": 7,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:08.36",
+    "track_id": 16,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.36",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.40",
+    "track_id": 16,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:08.48",
+    "track_id": 23,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:08.56",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.56",
+    "track_id": 1,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.68",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:08.76",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.76",
+    "track_id": 11,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.80",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.88",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.88",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:08.92",
+    "track_id": 25,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:08.96",
+    "track_id": 23,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:08.96",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:09.12",
+    "track_id": 25,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:09.20",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:09.28",
+    "track_id": 1,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:09.28",
+    "track_id": 22,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:09.32",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:09.36",
+    "track_id": 26,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:09.40",
+    "track_id": 3,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:09.52",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:09.84",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.3,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:10.12",
+    "track_id": 25,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:10.20",
+    "track_id": 6,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:10.24",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:10.28",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.9,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:10.48",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:10.56",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 6.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:10.68",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:10.72",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 2.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:10.84",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:10.84",
+    "track_id": 25,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:10.92",
+    "track_id": 27,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:11.00",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:11.12",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:11.20",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:11.28",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 6.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:11.56",
+    "track_id": 10,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:11.64",
+    "track_id": 25,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:11.68",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:11.88",
+    "track_id": 24,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:12.00",
+    "track_id": 8,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.00",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 5.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.00",
+    "track_id": 19,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:12.16",
+    "track_id": 25,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.20",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.48",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 3.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:12.60",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 3.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:12.64",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.72",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.80",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:12.88",
+    "track_id": 24,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:12.92",
+    "track_id": 1,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:13.00",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:13.20",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 0.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:13.24",
+    "track_id": 22,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:13.32",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:13.36",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:13.76",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:13.80",
+    "track_id": 22,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:13.84",
+    "track_id": 14,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.04",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.08",
+    "track_id": 26,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.12",
+    "track_id": 5,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 7.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:14.16",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:14.36",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:14.36",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:14.56",
+    "track_id": 21,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.76",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 3.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:14.80",
+    "track_id": 30,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.84",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:14.88",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:15.00",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:15.20",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:15.36",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:15.36",
+    "track_id": 27,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:15.52",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:15.56",
+    "track_id": 27,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:15.76",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 8.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:15.80",
+    "track_id": 24,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:15.92",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.28",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:16.44",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.48",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.48",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.48",
+    "track_id": 27,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.52",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:16.52",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:16.64",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:16.80",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:16.80",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:16.80",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 3.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:16.84",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.84",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:16.96",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:17.04",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:17.04",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.3,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:17.04",
+    "track_id": 20,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:17.16",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 10.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.24",
+    "track_id": 21,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.36",
+    "track_id": 9,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 10.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:17.40",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:17.52",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 4.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.56",
+    "track_id": 30,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.64",
+    "track_id": 22,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:17.68",
+    "track_id": 18,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 3.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:17.72",
+    "track_id": 33,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:17.76",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.84",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.92",
+    "track_id": 33,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:17.96",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.00",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.28",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.5,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.28",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 5.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.32",
+    "track_id": 22,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.72",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:18.80",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.00",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.08",
+    "track_id": 22,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.28",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.32",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 6.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.32",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:19.56",
+    "track_id": 8,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:19.72",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 6.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:19.80",
+    "track_id": 34,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:19.92",
+    "track_id": 33,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:20.00",
+    "track_id": 34,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:20.12",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 5.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:20.40",
+    "track_id": 28,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:20.44",
+    "track_id": 14,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:20.44",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:20.48",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:21.04",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 6.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:21.12",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:21.36",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:21.64",
+    "track_id": 22,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 3.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:21.84",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:22.04",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 6.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:22.04",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:22.28",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:22.80",
+    "track_id": 33,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:22.92",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 7.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.00",
+    "track_id": 36,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.20",
+    "track_id": 33,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.28",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:23.48",
+    "track_id": 37,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.48",
+    "track_id": 32,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:23.56",
+    "track_id": 37,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:23.56",
+    "track_id": 38,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.64",
+    "track_id": 8,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 8.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:23.64",
+    "track_id": 8,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:23.80",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:23.96",
+    "track_id": 38,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:24.00",
+    "track_id": 39,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:24.08",
+    "track_id": 37,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.5,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:24.16",
+    "track_id": 38,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:24.60",
+    "track_id": 39,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:24.80",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:24.84",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.3,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:24.92",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:24.92",
+    "track_id": 33,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.00",
+    "track_id": 37,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:25.04",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.5,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.12",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.20",
+    "track_id": 38,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.24",
+    "track_id": 37,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.28",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.36",
+    "track_id": 37,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:25.36",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 3.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:25.36",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.52",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.72",
+    "track_id": 36,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.84",
+    "track_id": 18,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:25.96",
+    "track_id": 34,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.04",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:26.08",
+    "track_id": 39,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.16",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:26.44",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.48",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 1.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.48",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 11.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:26.64",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 11.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:26.68",
+    "track_id": 23,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.88",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:26.96",
+    "track_id": 37,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:27.00",
+    "track_id": 8,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:27.04",
+    "track_id": 38,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:27.12",
+    "track_id": 14,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:27.16",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:27.24",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 8.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:27.28",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:27.48",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:27.84",
+    "track_id": 1,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:27.92",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:28.04",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:28.28",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:28.44",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:28.56",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:28.56",
+    "track_id": 42,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:28.64",
+    "track_id": 41,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:28.68",
+    "track_id": 17,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 11.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:29.04",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:29.16",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 1.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:29.24",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:29.44",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:29.64",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:29.64",
+    "track_id": 42,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:29.64",
+    "track_id": 42,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:29.68",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:29.76",
+    "track_id": 34,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:30.08",
+    "track_id": 42,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:30.24",
+    "track_id": 41,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:30.28",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:30.52",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:30.76",
+    "track_id": 30,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:30.76",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:31.16",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:31.28",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:31.32",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:31.56",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:31.56",
+    "track_id": 40,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:31.72",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:32.28",
+    "track_id": 35,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:32.32",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:32.36",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:32.36",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 11.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:32.44",
+    "track_id": 40,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:32.44",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:32.56",
+    "track_id": 40,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:32.56",
+    "track_id": 40,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:32.76",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:32.88",
+    "track_id": 40,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:32.88",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:32.96",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:33.00",
+    "track_id": 36,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:33.08",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:33.08",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 11.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:33.36",
+    "track_id": 46,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:33.60",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:33.64",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:33.68",
+    "track_id": 30,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 2.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:33.96",
+    "track_id": 46,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:34.24",
+    "track_id": 8,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:34.36",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:34.52",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:34.92",
+    "track_id": 40,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:35.12",
+    "track_id": 8,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:35.40",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:35.44",
+    "track_id": 40,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:35.56",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:36.28",
+    "track_id": 40,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:36.32",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:36.32",
+    "track_id": 47,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:36.64",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:36.72",
+    "track_id": 48,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:36.92",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:36.92",
+    "track_id": 48,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:36.96",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:37.00",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:37.76",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:37.80",
+    "track_id": 33,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:37.84",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:37.92",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:38.20",
+    "track_id": 36,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:38.36",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:38.76",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:39.00",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:39.00",
+    "track_id": 28,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 15.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:39.08",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:39.08",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:39.20",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:39.28",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:39.28",
+    "track_id": 48,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:39.44",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.7,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:39.48",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:39.76",
+    "track_id": 48,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:39.80",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 2.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:39.92",
+    "track_id": 48,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:39.92",
+    "track_id": 48,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:39.96",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 2.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:40.20",
+    "track_id": 45,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:40.36",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:40.36",
+    "track_id": 41,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:40.40",
+    "track_id": 43,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:40.64",
+    "track_id": 41,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:40.76",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:40.80",
+    "track_id": 47,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:40.80",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:40.80",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:40.80",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:40.92",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:41.32",
+    "track_id": 50,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:41.92",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:42.12",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:42.20",
+    "track_id": 48,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:42.32",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:42.44",
+    "track_id": 50,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:42.64",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 2.8,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:43.08",
+    "track_id": 47,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:43.16",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:43.28",
+    "track_id": 50,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:43.32",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:43.44",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:44.12",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:44.12",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 1.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:44.28",
+    "track_id": 33,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:44.48",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 4.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:44.88",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:45.12",
+    "track_id": 40,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:45.32",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 3.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:45.36",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:45.44",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.9,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:45.56",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 5.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:45.80",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 8.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:46.16",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 6.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:46.28",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:46.36",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:46.40",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 8.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:46.56",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 4.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:46.60",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:46.72",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:46.76",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:46.96",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.00",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:47.08",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:47.12",
+    "track_id": 53,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.28",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.40",
+    "track_id": 50,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.52",
+    "track_id": 43,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:47.60",
+    "track_id": 4,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.64",
+    "track_id": 53,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.72",
+    "track_id": 52,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:47.72",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:47.88",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:48.52",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:48.68",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 10.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:49.08",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:49.20",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 6.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:49.52",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 11.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:49.92",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:50.60",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:50.72",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:50.96",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:51.12",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.16",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.40",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.56",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 13.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.56",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.60",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:51.80",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 2.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.04",
+    "track_id": 58,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:52.24",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.24",
+    "track_id": 58,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.28",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:52.40",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.44",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 9.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.48",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:52.52",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 3.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:52.52",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:52.52",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:52.56",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 4.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:53.04",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:53.28",
+    "track_id": 4,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 7.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:54.08",
+    "track_id": 49,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 11.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:54.16",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:54.32",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 2.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:54.32",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 3.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:54.60",
+    "track_id": 35,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 4.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:54.80",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 3.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:55.12",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 1.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:55.56",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 4.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:55.88",
+    "track_id": 52,
+    "zone": "Zone B - Walkway",
+    "action": "Loitering",
+    "dwell_time_sec": 4.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:55.92",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:56.00",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:56.48",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:56.48",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:56.52",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:56.60",
+    "track_id": 52,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:56.88",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:56.92",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 6.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.08",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.12",
+    "track_id": 61,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.16",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.16",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:57.20",
+    "track_id": 58,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.56",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.64",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:57.72",
+    "track_id": 61,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:57.96",
+    "track_id": 41,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 18.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:58.28",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:58.44",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:58.64",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:59.12",
+    "track_id": 54,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:00:59.12",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:59.20",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:00:59.72",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:59.80",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:00:59.92",
+    "track_id": 64,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:00.04",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 9.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.12",
+    "track_id": 64,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.16",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:00.20",
+    "track_id": 58,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.32",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.44",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.64",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:00.84",
+    "track_id": 44,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:00.88",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:00.92",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:01.32",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:01.44",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.04",
+    "track_id": 64,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.12",
+    "track_id": 65,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:02.24",
+    "track_id": 60,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.32",
+    "track_id": 57,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 9.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:02.40",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 8.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.52",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.64",
+    "track_id": 66,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:02.76",
+    "track_id": 60,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.84",
+    "track_id": 66,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:02.92",
+    "track_id": 44,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:03.16",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:03.44",
+    "track_id": 68,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:03.72",
+    "track_id": 65,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:03.76",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:03.80",
+    "track_id": 61,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:03.88",
+    "track_id": 68,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.04",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.16",
+    "track_id": 69,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.20",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.20",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:04.44",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.1,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:04.48",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 10.8,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.52",
+    "track_id": 70,
+    "zone": "Zone B - Walkway",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:04.72",
+    "track_id": 70,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.76",
+    "track_id": 64,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:04.92",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.1,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:04.96",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:05.04",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:05.28",
+    "track_id": 58,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 9.7,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:05.60",
+    "track_id": 72,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:05.60",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 12.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:05.64",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:05.64",
+    "track_id": 69,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:06.12",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:06.16",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 12.5,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:06.48",
+    "track_id": 68,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:06.76",
+    "track_id": 62,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:06.84",
+    "track_id": 72,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.08",
+    "track_id": 69,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.12",
+    "track_id": 73,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:07.28",
+    "track_id": 65,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.32",
+    "track_id": 73,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.44",
+    "track_id": 68,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 1.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.48",
+    "track_id": 66,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 2.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:07.52",
+    "track_id": 70,
+    "zone": "Zone B - Walkway",
+    "action": "Standing",
+    "dwell_time_sec": 3.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:07.52",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:07.56",
+    "track_id": 52,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 5.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:07.68",
+    "track_id": 73,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:07.72",
+    "track_id": 61,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:07.76",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:07.80",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:08.00",
+    "track_id": 60,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 6.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:08.28",
+    "track_id": 59,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 12.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:08.60",
+    "track_id": 68,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 2.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:08.60",
+    "track_id": 68,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:08.92",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 3.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:09.12",
+    "track_id": 69,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:09.16",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:09.20",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:09.56",
+    "track_id": 65,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 5.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:09.76",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:09.80",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:09.88",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 3.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:10.00",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:10.56",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:10.56",
+    "track_id": 63,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.1,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:10.60",
+    "track_id": 61,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:10.64",
+    "track_id": 72,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:10.64",
+    "track_id": 56,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:10.68",
+    "track_id": 68,
+    "zone": "Zone B - Walkway",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:11.16",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:11.36",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:11.44",
+    "track_id": 60,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:11.60",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:11.76",
+    "track_id": 61,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:11.76",
+    "track_id": 78,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:11.80",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:11.96",
+    "track_id": 78,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:12.84",
+    "track_id": 79,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:13.00",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:13.04",
+    "track_id": 79,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:13.32",
+    "track_id": 70,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:13.36",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.6,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:13.80",
+    "track_id": 80,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:15.68",
+    "track_id": 78,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:15.72",
+    "track_id": 80,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.16",
+    "track_id": 82,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.16",
+    "track_id": 81,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.28",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:16.48",
+    "track_id": 78,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.60",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.76",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.9,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:16.76",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:17.12",
+    "track_id": 79,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.3,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:17.12",
+    "track_id": 83,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.20",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 3.5,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:17.24",
+    "track_id": 61,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.6,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:17.28",
+    "track_id": 80,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.44",
+    "track_id": 85,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:17.52",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.60",
+    "track_id": 79,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.64",
+    "track_id": 85,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.64",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 4.4,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:17.84",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 4.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:17.96",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 5.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:18.24",
+    "track_id": 85,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:18.36",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 4.7,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:18.56",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 5.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:18.80",
+    "track_id": 80,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:19.00",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:19.48",
+    "track_id": 87,
+    "zone": "Zone A - Stall Area",
+    "action": "Unknown",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:19.60",
+    "track_id": 86,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:19.68",
+    "track_id": 87,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 0.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:19.92",
+    "track_id": 79,
+    "zone": "None",
+    "action": "Standing",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.04",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.3,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.16",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 7.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.20",
+    "track_id": 86,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.48",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 8.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.56",
+    "track_id": 79,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.60",
+    "track_id": 63,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.80",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 7.6,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:20.96",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 8.2,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:21.04",
+    "track_id": 80,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "zone_enter"
+  },
+  {
+    "timestamp": "00:01:21.08",
+    "track_id": 85,
+    "zone": "None",
+    "action": "Walking",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:21.20",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 9.4,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:21.20",
+    "track_id": 82,
+    "zone": "None",
+    "action": "Loitering",
+    "dwell_time_sec": 0.0,
+    "event": "action_change"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 77,
+    "zone": "Zone A - Stall Area",
+    "action": "Loitering",
+    "dwell_time_sec": 9.4,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 70,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 8.5,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 76,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 6.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 74,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 7.9,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 87,
+    "zone": "Zone A - Stall Area",
+    "action": "Standing",
+    "dwell_time_sec": 1.8,
+    "event": "zone_exit"
+  },
+  {
+    "timestamp": "00:01:21.28",
+    "track_id": 80,
+    "zone": "Zone A - Stall Area",
+    "action": "Walking",
+    "dwell_time_sec": 0.2,
+    "event": "zone_exit"
+  }
+]

@@ -1,0 +1,650 @@
+timestamp,track_id,zone,action,dwell_time_sec,event
+00:00:00.64,5,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:00.68,3,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:00.80,8,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:00.84,1,None,Standing,0.0,action_change
+00:00:00.84,2,None,Standing,0.0,action_change
+00:00:00.84,4,None,Standing,0.0,action_change
+00:00:00.84,5,Zone A - Stall Area,Standing,0.2,action_change
+00:00:00.84,6,None,Standing,0.0,action_change
+00:00:00.92,7,None,Standing,0.0,action_change
+00:00:01.00,8,Zone B - Walkway,Standing,0.2,action_change
+00:00:01.24,10,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:01.36,5,Zone A - Stall Area,Standing,0.7,zone_exit
+00:00:01.44,4,None,Walking,0.0,action_change
+00:00:01.48,1,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:01.56,6,None,Walking,0.0,action_change
+00:00:01.56,10,Zone B - Walkway,Unknown,0.3,zone_exit
+00:00:01.56,10,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:01.60,9,Zone A - Stall Area,Standing,0.0,action_change
+00:00:01.60,9,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:01.64,10,Zone A - Stall Area,Walking,0.1,action_change
+00:00:01.72,10,Zone A - Stall Area,Walking,0.2,zone_exit
+00:00:01.72,10,Zone B - Walkway,Walking,0.3,zone_enter
+00:00:01.84,5,None,Walking,0.0,action_change
+00:00:01.96,12,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:02.16,11,None,Standing,0.0,action_change
+00:00:02.16,12,Zone B - Walkway,Standing,0.2,action_change
+00:00:02.32,9,Zone A - Stall Area,Walking,0.7,action_change
+00:00:02.40,9,Zone A - Stall Area,Walking,0.8,zone_exit
+00:00:02.40,5,Zone A - Stall Area,Walking,0.7,zone_enter
+00:00:02.52,6,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:02.64,10,Zone B - Walkway,Walking,1.2,zone_exit
+00:00:02.64,10,Zone A - Stall Area,Walking,0.2,zone_enter
+00:00:02.72,14,None,Standing,0.0,action_change
+00:00:02.76,8,Zone B - Walkway,Standing,2.0,zone_exit
+00:00:02.84,3,Zone A - Stall Area,Unknown,0.1,zone_exit
+00:00:02.88,1,Zone A - Stall Area,Walking,1.4,action_change
+00:00:02.88,12,Zone B - Walkway,Standing,0.9,zone_exit
+00:00:03.08,15,None,Standing,0.0,action_change
+00:00:03.08,13,None,Walking,0.0,action_change
+00:00:03.20,16,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:03.20,15,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:03.32,14,None,Walking,0.0,action_change
+00:00:03.40,16,Zone B - Walkway,Standing,0.2,action_change
+00:00:03.44,8,Zone B - Walkway,Standing,2.0,zone_enter
+00:00:03.52,12,None,Walking,0.0,action_change
+00:00:03.60,8,Zone B - Walkway,Walking,2.1,action_change
+00:00:03.68,15,Zone A - Stall Area,Walking,0.5,action_change
+00:00:03.76,15,Zone A - Stall Area,Walking,0.6,zone_exit
+00:00:03.76,18,None,Standing,0.0,action_change
+00:00:03.76,17,None,Standing,0.0,action_change
+00:00:03.84,19,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:03.92,20,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:03.96,9,Zone A - Stall Area,Walking,0.8,zone_enter
+00:00:04.04,19,Zone A - Stall Area,Standing,0.2,action_change
+00:00:04.04,3,None,Standing,0.0,action_change
+00:00:04.12,20,Zone B - Walkway,Standing,0.2,action_change
+00:00:04.12,3,Zone A - Stall Area,Standing,0.1,zone_enter
+00:00:04.36,18,None,Walking,0.0,action_change
+00:00:04.44,1,Zone A - Stall Area,Walking,2.8,zone_exit
+00:00:04.48,21,None,Standing,0.0,action_change
+00:00:04.64,12,Zone B - Walkway,Walking,0.9,zone_enter
+00:00:04.68,8,Zone B - Walkway,Standing,3.2,action_change
+00:00:04.84,17,None,Walking,0.0,action_change
+00:00:04.88,8,Zone B - Walkway,Standing,3.4,zone_exit
+00:00:04.88,4,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:04.92,10,Zone A - Stall Area,Walking,0.4,zone_exit
+00:00:05.00,15,None,Standing,0.0,action_change
+00:00:05.04,15,Zone A - Stall Area,Standing,0.6,zone_enter
+00:00:05.08,18,None,Standing,0.0,action_change
+00:00:05.08,21,None,Walking,0.0,action_change
+00:00:05.08,22,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:05.12,10,Zone A - Stall Area,Walking,0.4,zone_enter
+00:00:05.28,22,Zone B - Walkway,Standing,0.2,action_change
+00:00:05.32,12,Zone B - Walkway,Walking,1.6,zone_exit
+00:00:05.64,7,Zone B - Walkway,Standing,0.0,zone_enter
+00:00:05.72,4,Zone A - Stall Area,Walking,0.8,zone_exit
+00:00:05.76,1,None,Loitering,0.0,action_change
+00:00:06.00,6,Zone A - Stall Area,Standing,2.7,action_change
+00:00:06.12,9,Zone A - Stall Area,Walking,2.3,zone_exit
+00:00:06.12,9,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:06.24,20,Zone B - Walkway,Standing,2.3,zone_exit
+00:00:06.28,22,Zone B - Walkway,Standing,1.2,zone_exit
+00:00:06.28,7,Zone B - Walkway,Walking,0.6,action_change
+00:00:06.44,22,Zone B - Walkway,Standing,1.2,zone_enter
+00:00:06.60,20,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:06.68,23,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:06.84,14,None,Standing,0.0,action_change
+00:00:06.84,11,None,Walking,0.0,action_change
+00:00:06.88,20,Zone A - Stall Area,Walking,0.3,action_change
+00:00:06.88,23,Zone B - Walkway,Standing,0.2,action_change
+00:00:06.92,6,Zone A - Stall Area,Walking,3.6,action_change
+00:00:06.92,10,Zone A - Stall Area,Walking,1.8,zone_exit
+00:00:07.12,10,None,Standing,0.0,action_change
+00:00:07.16,10,Zone A - Stall Area,Standing,1.8,zone_enter
+00:00:07.20,24,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:07.32,15,Zone A - Stall Area,Standing,0.8,zone_exit
+00:00:07.40,23,Zone B - Walkway,Standing,0.7,zone_exit
+00:00:07.40,24,Zone B - Walkway,Standing,0.2,action_change
+00:00:07.56,23,None,Walking,0.0,action_change
+00:00:07.60,11,None,Loitering,0.0,action_change
+00:00:07.64,18,None,Walking,0.0,action_change
+00:00:07.68,14,None,Loitering,0.0,action_change
+00:00:07.72,24,Zone B - Walkway,Standing,0.5,zone_exit
+00:00:07.72,24,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:07.92,19,Zone A - Stall Area,Standing,1.5,zone_exit
+00:00:08.32,7,Zone B - Walkway,Walking,0.6,zone_exit
+00:00:08.36,16,Zone B - Walkway,Loitering,5.2,action_change
+00:00:08.36,24,Zone A - Stall Area,Walking,0.6,action_change
+00:00:08.40,16,Zone B - Walkway,Loitering,5.2,zone_exit
+00:00:08.48,23,Zone B - Walkway,Walking,0.7,zone_enter
+00:00:08.56,14,None,Walking,0.0,action_change
+00:00:08.56,1,None,Standing,0.0,action_change
+00:00:08.68,19,Zone A - Stall Area,Standing,1.5,zone_enter
+00:00:08.76,18,None,Loitering,0.0,action_change
+00:00:08.76,11,None,Walking,0.0,action_change
+00:00:08.80,19,Zone A - Stall Area,Walking,1.6,action_change
+00:00:08.88,9,Zone B - Walkway,Loitering,2.8,action_change
+00:00:08.88,24,Zone A - Stall Area,Standing,1.2,action_change
+00:00:08.92,25,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:08.96,23,Zone B - Walkway,Walking,1.2,zone_exit
+00:00:08.96,6,Zone A - Stall Area,Walking,3.7,zone_exit
+00:00:09.12,25,Zone B - Walkway,Standing,0.2,action_change
+00:00:09.20,18,None,Walking,0.0,action_change
+00:00:09.28,1,None,Loitering,0.0,action_change
+00:00:09.28,22,Zone B - Walkway,Standing,2.0,zone_exit
+00:00:09.32,6,Zone A - Stall Area,Walking,3.7,zone_enter
+00:00:09.36,26,None,Standing,0.0,action_change
+00:00:09.40,3,Zone A - Stall Area,Standing,2.9,zone_exit
+00:00:09.52,5,Zone A - Stall Area,Walking,5.3,zone_exit
+00:00:09.84,5,Zone A - Stall Area,Walking,5.3,zone_enter
+00:00:10.12,25,Zone B - Walkway,Standing,1.2,zone_exit
+00:00:10.20,6,Zone A - Stall Area,Walking,4.6,zone_exit
+00:00:10.24,24,Zone A - Stall Area,Standing,2.5,zone_exit
+00:00:10.28,20,Zone A - Stall Area,Standing,2.9,action_change
+00:00:10.48,24,Zone A - Stall Area,Standing,2.5,zone_enter
+00:00:10.56,5,Zone A - Stall Area,Loitering,6.0,action_change
+00:00:10.68,24,Zone A - Stall Area,Walking,2.7,action_change
+00:00:10.72,1,Zone A - Stall Area,Loitering,2.8,zone_enter
+00:00:10.84,20,Zone A - Stall Area,Walking,3.4,action_change
+00:00:10.84,25,None,Walking,0.0,action_change
+00:00:10.92,27,None,Standing,0.0,action_change
+00:00:11.00,24,Zone A - Stall Area,Walking,3.0,zone_exit
+00:00:11.12,24,Zone A - Stall Area,Walking,3.0,zone_enter
+00:00:11.20,24,Zone A - Stall Area,Standing,3.1,action_change
+00:00:11.28,5,Zone A - Stall Area,Standing,6.8,action_change
+00:00:11.56,10,Zone A - Stall Area,Standing,3.1,zone_exit
+00:00:11.64,25,None,Standing,0.0,action_change
+00:00:11.68,17,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:11.88,24,Zone A - Stall Area,Standing,3.8,zone_exit
+00:00:12.00,8,None,Walking,0.0,action_change
+00:00:12.00,9,Zone B - Walkway,Standing,5.0,action_change
+00:00:12.00,19,Zone A - Stall Area,Walking,2.8,zone_exit
+00:00:12.16,25,None,Walking,0.0,action_change
+00:00:12.20,4,None,Standing,0.0,action_change
+00:00:12.48,1,Zone A - Stall Area,Loitering,3.9,zone_exit
+00:00:12.60,8,Zone B - Walkway,Walking,3.4,zone_enter
+00:00:12.64,9,Zone B - Walkway,Loitering,5.6,action_change
+00:00:12.72,4,None,Walking,0.0,action_change
+00:00:12.80,28,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:12.88,24,None,Loitering,0.0,action_change
+00:00:12.92,1,None,Walking,0.0,action_change
+00:00:13.00,28,Zone A - Stall Area,Standing,0.2,action_change
+00:00:13.20,24,Zone B - Walkway,Loitering,0.5,zone_enter
+00:00:13.24,22,None,Walking,0.0,action_change
+00:00:13.32,4,None,Standing,0.0,action_change
+00:00:13.36,18,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:13.76,24,Zone B - Walkway,Loitering,1.1,zone_exit
+00:00:13.80,22,None,Standing,0.0,action_change
+00:00:13.84,14,None,Loitering,0.0,action_change
+00:00:14.04,4,None,Walking,0.0,action_change
+00:00:14.08,26,None,Walking,0.0,action_change
+00:00:14.12,5,Zone A - Stall Area,Standing,7.6,zone_exit
+00:00:14.16,20,Zone A - Stall Area,Walking,6.5,zone_exit
+00:00:14.36,24,Zone B - Walkway,Loitering,1.1,zone_enter
+00:00:14.36,20,Zone A - Stall Area,Walking,6.5,zone_enter
+00:00:14.56,21,None,Standing,0.0,action_change
+00:00:14.76,8,Zone B - Walkway,Walking,3.5,zone_exit
+00:00:14.80,30,None,Standing,0.0,action_change
+00:00:14.84,28,Zone A - Stall Area,Walking,2.0,action_change
+00:00:14.88,4,None,Standing,0.0,action_change
+00:00:15.00,24,Zone B - Walkway,Loitering,1.7,zone_exit
+00:00:15.20,17,Zone A - Stall Area,Standing,2.6,action_change
+00:00:15.36,24,Zone B - Walkway,Loitering,1.7,zone_enter
+00:00:15.36,27,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:15.52,4,None,Walking,0.0,action_change
+00:00:15.56,27,Zone A - Stall Area,Standing,0.2,zone_exit
+00:00:15.76,9,Zone B - Walkway,Standing,8.7,action_change
+00:00:15.80,24,Zone B - Walkway,Loitering,2.2,zone_exit
+00:00:15.92,18,Zone B - Walkway,Standing,1.8,action_change
+00:00:16.28,14,Zone A - Stall Area,Loitering,0.0,zone_enter
+00:00:16.44,14,Zone A - Stall Area,Walking,0.2,action_change
+00:00:16.48,28,Zone A - Stall Area,Standing,3.7,action_change
+00:00:16.48,18,Zone B - Walkway,Loitering,2.4,action_change
+00:00:16.48,27,None,Loitering,0.0,action_change
+00:00:16.52,14,Zone A - Stall Area,Walking,0.2,zone_exit
+00:00:16.52,14,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:16.64,32,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:16.80,14,Zone B - Walkway,Walking,0.3,zone_exit
+00:00:16.80,14,Zone A - Stall Area,Walking,0.2,zone_enter
+00:00:16.80,8,Zone B - Walkway,Walking,3.5,zone_enter
+00:00:16.84,17,Zone A - Stall Area,Loitering,4.2,action_change
+00:00:16.84,32,Zone A - Stall Area,Standing,0.2,action_change
+00:00:16.96,18,Zone B - Walkway,Loitering,2.9,zone_exit
+00:00:17.04,14,Zone A - Stall Area,Walking,0.5,zone_exit
+00:00:17.04,14,Zone B - Walkway,Walking,0.3,zone_enter
+00:00:17.04,20,Zone A - Stall Area,Walking,7.1,zone_exit
+00:00:17.16,9,Zone B - Walkway,Loitering,10.1,action_change
+00:00:17.24,21,None,Walking,0.0,action_change
+00:00:17.36,9,Zone B - Walkway,Loitering,10.3,zone_exit
+00:00:17.40,18,Zone B - Walkway,Loitering,2.9,zone_enter
+00:00:17.52,8,Zone B - Walkway,Loitering,4.2,action_change
+00:00:17.56,30,None,Walking,0.0,action_change
+00:00:17.64,22,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:17.68,18,Zone B - Walkway,Loitering,3.2,zone_exit
+00:00:17.72,33,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:17.76,18,None,Standing,0.0,action_change
+00:00:17.84,14,Zone B - Walkway,Standing,1.1,action_change
+00:00:17.92,33,Zone B - Walkway,Standing,0.2,action_change
+00:00:17.96,28,Zone A - Stall Area,Loitering,5.2,action_change
+00:00:18.00,32,Zone A - Stall Area,Walking,1.4,action_change
+00:00:18.28,14,Zone B - Walkway,Loitering,1.5,action_change
+00:00:18.28,17,Zone A - Stall Area,Standing,5.7,action_change
+00:00:18.32,22,Zone A - Stall Area,Walking,0.7,action_change
+00:00:18.72,17,Zone A - Stall Area,Walking,6.1,action_change
+00:00:18.80,32,Zone A - Stall Area,Standing,2.2,action_change
+00:00:19.00,14,Zone B - Walkway,Standing,2.2,action_change
+00:00:19.08,22,Zone A - Stall Area,Loitering,1.4,action_change
+00:00:19.28,32,Zone A - Stall Area,Walking,2.6,action_change
+00:00:19.32,17,Zone A - Stall Area,Loitering,6.7,action_change
+00:00:19.32,8,Zone B - Walkway,Loitering,5.9,zone_exit
+00:00:19.56,8,None,Walking,0.0,action_change
+00:00:19.72,28,Zone A - Stall Area,Loitering,6.9,zone_exit
+00:00:19.80,34,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:19.92,33,Zone B - Walkway,Standing,2.2,zone_exit
+00:00:20.00,34,Zone A - Stall Area,Standing,0.2,action_change
+00:00:20.12,8,Zone B - Walkway,Walking,5.9,zone_enter
+00:00:20.40,28,None,Walking,0.0,action_change
+00:00:20.44,14,Zone B - Walkway,Standing,3.7,zone_exit
+00:00:20.44,14,Zone A - Stall Area,Standing,0.5,zone_enter
+00:00:20.48,18,None,Walking,0.0,action_change
+00:00:21.04,8,Zone B - Walkway,Walking,6.8,zone_exit
+00:00:21.12,14,Zone A - Stall Area,Walking,1.2,action_change
+00:00:21.36,32,Zone A - Stall Area,Standing,4.7,action_change
+00:00:21.64,22,Zone A - Stall Area,Loitering,3.5,zone_exit
+00:00:21.84,35,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:22.04,8,Zone B - Walkway,Walking,6.8,zone_enter
+00:00:22.04,35,Zone A - Stall Area,Standing,0.2,action_change
+00:00:22.28,28,Zone A - Stall Area,Walking,6.9,zone_enter
+00:00:22.80,33,None,Walking,0.0,action_change
+00:00:22.92,28,Zone A - Stall Area,Loitering,7.6,action_change
+00:00:23.00,36,None,Standing,0.0,action_change
+00:00:23.20,33,None,Loitering,0.0,action_change
+00:00:23.28,14,Zone A - Stall Area,Walking,1.3,zone_exit
+00:00:23.48,37,None,Standing,0.0,action_change
+00:00:23.48,32,Zone A - Stall Area,Standing,4.8,zone_exit
+00:00:23.56,37,Zone B - Walkway,Standing,0.0,zone_enter
+00:00:23.56,38,None,Standing,0.0,action_change
+00:00:23.64,8,Zone B - Walkway,Walking,8.4,zone_exit
+00:00:23.64,8,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:23.80,35,Zone A - Stall Area,Walking,2.0,action_change
+00:00:23.96,38,Zone B - Walkway,Standing,0.0,zone_enter
+00:00:24.00,39,None,Standing,0.0,action_change
+00:00:24.08,37,Zone B - Walkway,Walking,0.5,action_change
+00:00:24.16,38,Zone B - Walkway,Walking,0.2,action_change
+00:00:24.60,39,None,Walking,0.0,action_change
+00:00:24.80,4,None,Loitering,0.0,action_change
+00:00:24.84,14,Zone A - Stall Area,Walking,1.3,zone_enter
+00:00:24.92,4,Zone B - Walkway,Loitering,0.0,zone_enter
+00:00:24.92,33,None,Walking,0.0,action_change
+00:00:25.00,37,Zone B - Walkway,Walking,1.4,zone_exit
+00:00:25.04,14,Zone A - Stall Area,Loitering,1.5,action_change
+00:00:25.12,35,Zone A - Stall Area,Standing,3.3,action_change
+00:00:25.20,38,Zone B - Walkway,Standing,1.2,action_change
+00:00:25.24,37,None,Standing,0.0,action_change
+00:00:25.28,4,Zone B - Walkway,Walking,0.4,action_change
+00:00:25.36,37,Zone B - Walkway,Standing,1.4,zone_enter
+00:00:25.36,1,Zone A - Stall Area,Unknown,3.9,zone_enter
+00:00:25.36,18,None,Standing,0.0,action_change
+00:00:25.52,1,Zone A - Stall Area,Standing,4.1,action_change
+00:00:25.72,36,None,Walking,0.0,action_change
+00:00:25.84,18,None,Walking,0.0,action_change
+00:00:25.96,34,Zone A - Stall Area,Walking,5.2,action_change
+00:00:26.04,28,Zone A - Stall Area,Loitering,8.6,zone_exit
+00:00:26.08,39,None,Standing,0.0,action_change
+00:00:26.16,40,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:26.44,40,Zone A - Stall Area,Standing,0.3,action_change
+00:00:26.48,4,Zone B - Walkway,Loitering,1.6,action_change
+00:00:26.48,17,Zone A - Stall Area,Loitering,11.8,zone_exit
+00:00:26.64,17,Zone A - Stall Area,Loitering,11.8,zone_enter
+00:00:26.68,23,None,Standing,0.0,action_change
+00:00:26.88,40,Zone A - Stall Area,Walking,0.7,action_change
+00:00:26.96,37,Zone B - Walkway,Standing,3.0,zone_exit
+00:00:27.00,8,Zone A - Stall Area,Walking,1.3,zone_exit
+00:00:27.04,38,Zone B - Walkway,Standing,3.1,zone_exit
+00:00:27.12,14,Zone A - Stall Area,Loitering,1.5,zone_exit
+00:00:27.16,28,Zone A - Stall Area,Loitering,8.6,zone_enter
+00:00:27.24,28,Zone A - Stall Area,Walking,8.7,action_change
+00:00:27.28,30,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:27.48,30,Zone B - Walkway,Standing,0.2,action_change
+00:00:27.84,1,Zone A - Stall Area,Standing,4.4,zone_exit
+00:00:27.92,30,Zone B - Walkway,Walking,0.6,action_change
+00:00:28.04,4,Zone B - Walkway,Loitering,2.6,zone_exit
+00:00:28.28,35,Zone A - Stall Area,Standing,4.4,zone_exit
+00:00:28.44,30,Zone B - Walkway,Standing,1.2,action_change
+00:00:28.56,4,None,Walking,0.0,action_change
+00:00:28.56,42,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:28.64,41,None,Standing,0.0,action_change
+00:00:28.68,17,Zone A - Stall Area,Loitering,11.8,zone_exit
+00:00:29.04,30,Zone B - Walkway,Walking,1.8,action_change
+00:00:29.16,30,Zone B - Walkway,Walking,1.9,zone_exit
+00:00:29.24,35,Zone A - Stall Area,Standing,4.4,zone_enter
+00:00:29.44,43,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:29.64,43,Zone A - Stall Area,Standing,0.2,action_change
+00:00:29.64,42,None,Standing,0.0,action_change
+00:00:29.64,42,Zone B - Walkway,Standing,1.1,zone_exit
+00:00:29.68,40,Zone A - Stall Area,Walking,2.6,zone_exit
+00:00:29.76,34,Zone A - Stall Area,Walking,6.7,zone_exit
+00:00:30.08,42,None,Walking,0.0,action_change
+00:00:30.24,41,None,Walking,0.0,action_change
+00:00:30.28,35,Zone A - Stall Area,Walking,5.4,action_change
+00:00:30.52,40,Zone A - Stall Area,Walking,2.6,zone_enter
+00:00:30.76,30,None,Standing,0.0,action_change
+00:00:30.76,4,None,Loitering,0.0,action_change
+00:00:31.16,44,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:31.28,30,Zone B - Walkway,Standing,1.9,zone_enter
+00:00:31.32,4,None,Walking,0.0,action_change
+00:00:31.56,40,Zone A - Stall Area,Walking,3.7,zone_exit
+00:00:31.56,40,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:31.72,43,Zone A - Stall Area,Standing,0.2,zone_exit
+00:00:32.28,35,Zone A - Stall Area,Walking,6.6,zone_exit
+00:00:32.32,43,Zone A - Stall Area,Standing,0.2,zone_enter
+00:00:32.36,33,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:32.36,28,Zone A - Stall Area,Walking,11.6,zone_exit
+00:00:32.44,40,Zone B - Walkway,Walking,0.9,zone_exit
+00:00:32.44,40,Zone A - Stall Area,Walking,3.7,zone_enter
+00:00:32.56,40,Zone A - Stall Area,Walking,3.8,zone_exit
+00:00:32.56,40,Zone B - Walkway,Walking,0.9,zone_enter
+00:00:32.76,44,Zone A - Stall Area,Walking,1.2,action_change
+00:00:32.88,40,Zone B - Walkway,Standing,1.2,action_change
+00:00:32.88,45,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:32.96,44,Zone A - Stall Area,Walking,1.4,zone_exit
+00:00:33.00,36,None,Standing,0.0,action_change
+00:00:33.08,45,Zone A - Stall Area,Standing,0.2,action_change
+00:00:33.08,28,Zone A - Stall Area,Walking,11.6,zone_enter
+00:00:33.36,46,None,Standing,0.0,action_change
+00:00:33.60,33,Zone A - Stall Area,Walking,1.2,zone_exit
+00:00:33.64,43,Zone A - Stall Area,Walking,1.6,action_change
+00:00:33.68,30,Zone B - Walkway,Standing,2.2,zone_exit
+00:00:33.96,46,None,Walking,0.0,action_change
+00:00:34.24,8,None,Loitering,0.0,action_change
+00:00:34.36,41,Zone A - Stall Area,Walking,0.0,zone_enter
+00:00:34.52,33,Zone A - Stall Area,Walking,1.2,zone_enter
+00:00:34.92,40,Zone B - Walkway,Standing,3.0,zone_exit
+00:00:35.12,8,None,Standing,0.0,action_change
+00:00:35.40,44,None,Standing,0.0,action_change
+00:00:35.44,40,None,Loitering,0.0,action_change
+00:00:35.56,45,Zone A - Stall Area,Standing,0.6,zone_exit
+00:00:36.28,40,None,Walking,0.0,action_change
+00:00:36.32,44,None,Loitering,0.0,action_change
+00:00:36.32,47,None,Standing,0.0,action_change
+00:00:36.64,33,Zone A - Stall Area,Walking,3.2,zone_exit
+00:00:36.72,48,Zone B - Walkway,Unknown,0.0,zone_enter
+00:00:36.92,44,None,Standing,0.0,action_change
+00:00:36.92,48,Zone B - Walkway,Standing,0.2,action_change
+00:00:36.96,45,Zone A - Stall Area,Standing,0.6,zone_enter
+00:00:37.00,43,Zone A - Stall Area,Walking,2.9,zone_exit
+00:00:37.76,41,Zone A - Stall Area,Standing,3.4,action_change
+00:00:37.80,33,None,Standing,0.0,action_change
+00:00:37.84,44,None,Loitering,0.0,action_change
+00:00:37.92,45,Zone A - Stall Area,Walking,1.6,action_change
+00:00:38.20,36,None,Walking,0.0,action_change
+00:00:38.36,33,Zone A - Stall Area,Standing,3.2,zone_enter
+00:00:38.76,44,None,Standing,0.0,action_change
+00:00:39.00,33,Zone A - Stall Area,Walking,3.8,action_change
+00:00:39.00,28,Zone A - Stall Area,Walking,15.4,zone_exit
+00:00:39.08,49,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:39.08,41,Zone A - Stall Area,Standing,4.7,zone_exit
+00:00:39.20,44,None,Loitering,0.0,action_change
+00:00:39.28,49,Zone A - Stall Area,Standing,0.2,action_change
+00:00:39.28,48,Zone B - Walkway,Standing,0.5,zone_exit
+00:00:39.44,41,Zone A - Stall Area,Standing,4.7,zone_enter
+00:00:39.48,41,Zone A - Stall Area,Walking,4.8,action_change
+00:00:39.76,48,Zone B - Walkway,Standing,0.5,zone_enter
+00:00:39.80,4,Zone B - Walkway,Walking,2.6,zone_enter
+00:00:39.92,48,Zone B - Walkway,Standing,0.7,zone_exit
+00:00:39.92,48,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:39.96,4,Zone B - Walkway,Walking,2.8,zone_exit
+00:00:40.20,45,Zone A - Stall Area,Walking,1.8,zone_exit
+00:00:40.36,41,Zone A - Stall Area,Walking,5.6,zone_exit
+00:00:40.36,41,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:40.40,43,None,Standing,0.0,action_change
+00:00:40.64,41,Zone B - Walkway,Walking,0.3,zone_exit
+00:00:40.76,41,Zone A - Stall Area,Walking,5.6,zone_enter
+00:00:40.80,47,Zone A - Stall Area,Standing,0.0,zone_enter
+00:00:40.80,49,Zone A - Stall Area,Walking,1.7,action_change
+00:00:40.80,43,Zone A - Stall Area,Standing,2.9,zone_enter
+00:00:40.80,33,Zone A - Stall Area,Walking,5.6,zone_exit
+00:00:40.92,33,Zone A - Stall Area,Walking,5.6,zone_enter
+00:00:41.32,50,None,Standing,0.0,action_change
+00:00:41.92,33,Zone A - Stall Area,Walking,6.6,zone_exit
+00:00:42.12,33,Zone A - Stall Area,Walking,6.6,zone_enter
+00:00:42.20,48,Zone A - Stall Area,Standing,0.2,zone_exit
+00:00:42.32,35,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:42.44,50,None,Walking,0.0,action_change
+00:00:42.64,4,Zone B - Walkway,Walking,2.8,zone_enter
+00:00:43.08,47,Zone A - Stall Area,Standing,0.2,zone_exit
+00:00:43.16,49,Zone A - Stall Area,Walking,2.0,zone_exit
+00:00:43.28,50,None,Standing,0.0,action_change
+00:00:43.32,49,Zone A - Stall Area,Walking,2.0,zone_enter
+00:00:43.44,43,Zone A - Stall Area,Walking,5.2,action_change
+00:00:44.12,43,Zone A - Stall Area,Walking,5.9,zone_exit
+00:00:44.12,35,Zone B - Walkway,Standing,1.8,action_change
+00:00:44.28,33,Zone A - Stall Area,Walking,6.7,zone_exit
+00:00:44.48,4,Zone B - Walkway,Standing,4.6,action_change
+00:00:44.88,4,Zone B - Walkway,Loitering,5.0,action_change
+00:00:45.12,40,None,Standing,0.0,action_change
+00:00:45.32,35,Zone B - Walkway,Walking,3.0,action_change
+00:00:45.36,4,Zone B - Walkway,Loitering,5.5,zone_exit
+00:00:45.44,43,Zone A - Stall Area,Walking,5.9,zone_enter
+00:00:45.56,4,Zone B - Walkway,Loitering,5.5,zone_enter
+00:00:45.80,41,Zone A - Stall Area,Walking,8.5,zone_exit
+00:00:46.16,4,Zone B - Walkway,Loitering,6.1,zone_exit
+00:00:46.28,49,Zone A - Stall Area,Walking,5.0,zone_exit
+00:00:46.36,44,Zone A - Stall Area,Loitering,1.4,zone_enter
+00:00:46.40,41,Zone A - Stall Area,Walking,8.5,zone_enter
+00:00:46.56,35,Zone B - Walkway,Standing,4.2,action_change
+00:00:46.60,44,Zone A - Stall Area,Loitering,1.6,zone_exit
+00:00:46.72,35,Zone B - Walkway,Standing,4.4,zone_exit
+00:00:46.76,52,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:46.96,52,Zone A - Stall Area,Standing,0.2,action_change
+00:00:47.00,49,Zone A - Stall Area,Walking,5.0,zone_enter
+00:00:47.08,54,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:47.12,53,None,Standing,0.0,action_change
+00:00:47.28,54,Zone A - Stall Area,Standing,0.2,action_change
+00:00:47.40,50,None,Walking,0.0,action_change
+00:00:47.52,43,Zone A - Stall Area,Walking,6.0,zone_exit
+00:00:47.60,4,None,Walking,0.0,action_change
+00:00:47.64,53,None,Walking,0.0,action_change
+00:00:47.72,52,None,Walking,0.0,action_change
+00:00:47.72,52,Zone A - Stall Area,Walking,1.0,zone_exit
+00:00:47.88,54,Zone A - Stall Area,Walking,0.8,action_change
+00:00:48.52,54,Zone A - Stall Area,Standing,1.4,action_change
+00:00:48.68,41,Zone A - Stall Area,Loitering,10.8,action_change
+00:00:49.08,52,Zone B - Walkway,Walking,0.0,zone_enter
+00:00:49.20,4,Zone B - Walkway,Walking,6.1,zone_enter
+00:00:49.52,41,Zone A - Stall Area,Standing,11.6,action_change
+00:00:49.92,44,None,Standing,0.0,action_change
+00:00:50.60,44,None,Loitering,0.0,action_change
+00:00:50.72,56,None,Standing,0.0,action_change
+00:00:50.96,57,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:51.12,44,None,Standing,0.0,action_change
+00:00:51.16,57,Zone A - Stall Area,Standing,0.2,action_change
+00:00:51.40,56,None,Walking,0.0,action_change
+00:00:51.56,41,Zone A - Stall Area,Loitering,13.6,action_change
+00:00:51.56,44,None,Loitering,0.0,action_change
+00:00:51.60,49,Zone A - Stall Area,Loitering,8.6,action_change
+00:00:51.80,52,Zone B - Walkway,Loitering,2.4,action_change
+00:00:52.04,58,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:52.24,54,Zone A - Stall Area,Loitering,5.2,action_change
+00:00:52.24,58,Zone A - Stall Area,Standing,0.2,action_change
+00:00:52.28,59,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:52.40,44,None,Standing,0.0,action_change
+00:00:52.44,49,Zone A - Stall Area,Walking,9.4,action_change
+00:00:52.48,59,Zone A - Stall Area,Standing,0.2,action_change
+00:00:52.52,52,Zone B - Walkway,Loitering,3.1,zone_exit
+00:00:52.52,52,Zone A - Stall Area,Loitering,1.0,zone_enter
+00:00:52.52,35,Zone B - Walkway,Standing,4.4,zone_enter
+00:00:52.56,35,Zone B - Walkway,Loitering,4.4,action_change
+00:00:53.04,44,None,Loitering,0.0,action_change
+00:00:53.28,4,Zone B - Walkway,Walking,7.2,zone_exit
+00:00:54.08,49,Zone A - Stall Area,Walking,11.1,zone_exit
+00:00:54.16,54,Zone A - Stall Area,Walking,7.1,action_change
+00:00:54.32,52,Zone A - Stall Area,Loitering,2.1,zone_exit
+00:00:54.32,52,Zone B - Walkway,Loitering,3.1,zone_enter
+00:00:54.60,35,Zone B - Walkway,Loitering,4.4,zone_exit
+00:00:54.80,52,Zone B - Walkway,Walking,3.6,action_change
+00:00:55.12,44,Zone A - Stall Area,Loitering,1.6,zone_enter
+00:00:55.56,52,Zone B - Walkway,Loitering,4.3,action_change
+00:00:55.88,52,Zone B - Walkway,Loitering,4.6,zone_exit
+00:00:55.92,57,Zone A - Stall Area,Walking,5.0,action_change
+00:00:56.00,59,Zone A - Stall Area,Walking,3.2,action_change
+00:00:56.48,56,None,Loitering,0.0,action_change
+00:00:56.48,59,Zone A - Stall Area,Standing,3.7,action_change
+00:00:56.52,54,Zone A - Stall Area,Walking,7.4,zone_exit
+00:00:56.60,52,None,Walking,0.0,action_change
+00:00:56.88,60,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:56.92,57,Zone A - Stall Area,Loitering,6.0,action_change
+00:00:57.08,60,Zone A - Stall Area,Standing,0.2,action_change
+00:00:57.12,61,None,Standing,0.0,action_change
+00:00:57.16,44,None,Walking,0.0,action_change
+00:00:57.16,44,Zone A - Stall Area,Walking,3.2,zone_exit
+00:00:57.20,58,Zone A - Stall Area,Loitering,4.6,action_change
+00:00:57.56,62,None,Standing,0.0,action_change
+00:00:57.64,54,Zone A - Stall Area,Walking,7.4,zone_enter
+00:00:57.72,61,None,Walking,0.0,action_change
+00:00:57.96,41,Zone A - Stall Area,Loitering,18.0,zone_exit
+00:00:58.28,54,Zone A - Stall Area,Loitering,8.0,action_change
+00:00:58.44,63,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:00:58.64,63,Zone A - Stall Area,Standing,0.2,action_change
+00:00:59.12,54,Zone A - Stall Area,Loitering,8.9,zone_exit
+00:00:59.12,56,None,Standing,0.0,action_change
+00:00:59.20,44,Zone A - Stall Area,Walking,3.2,zone_enter
+00:00:59.72,62,None,Walking,0.0,action_change
+00:00:59.80,56,None,Walking,0.0,action_change
+00:00:59.92,64,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:00.04,57,Zone A - Stall Area,Walking,9.1,action_change
+00:01:00.12,64,Zone A - Stall Area,Standing,0.2,action_change
+00:01:00.16,52,Zone A - Stall Area,Walking,2.1,zone_enter
+00:01:00.20,58,Zone A - Stall Area,Walking,7.3,action_change
+00:01:00.32,62,None,Standing,0.0,action_change
+00:01:00.44,56,None,Standing,0.0,action_change
+00:01:00.64,44,Zone A - Stall Area,Loitering,4.6,action_change
+00:01:00.84,44,Zone A - Stall Area,Loitering,4.8,zone_exit
+00:01:00.88,60,Zone A - Stall Area,Standing,2.0,zone_exit
+00:01:00.92,56,None,Walking,0.0,action_change
+00:01:01.32,44,None,Standing,0.0,action_change
+00:01:01.44,56,None,Loitering,0.0,action_change
+00:01:02.04,64,Zone A - Stall Area,Walking,2.1,action_change
+00:01:02.12,65,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:02.24,60,None,Walking,0.0,action_change
+00:01:02.32,57,Zone A - Stall Area,Walking,9.3,zone_exit
+00:01:02.40,59,Zone A - Stall Area,Loitering,8.8,action_change
+00:01:02.52,62,None,Loitering,0.0,action_change
+00:01:02.64,66,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:02.76,60,None,Standing,0.0,action_change
+00:01:02.84,66,Zone A - Stall Area,Standing,0.2,action_change
+00:01:02.92,44,None,Walking,0.0,action_change
+00:01:03.16,63,Zone A - Stall Area,Standing,2.5,zone_exit
+00:01:03.44,68,None,Walking,0.0,action_change
+00:01:03.72,65,Zone A - Stall Area,Standing,1.2,action_change
+00:01:03.76,60,Zone A - Stall Area,Standing,2.0,zone_enter
+00:01:03.80,61,None,Standing,0.0,action_change
+00:01:03.88,68,None,Standing,0.0,action_change
+00:01:04.04,62,None,Walking,0.0,action_change
+00:01:04.16,69,None,Standing,0.0,action_change
+00:01:04.20,60,Zone A - Stall Area,Walking,2.4,action_change
+00:01:04.20,52,Zone A - Stall Area,Walking,4.1,zone_exit
+00:01:04.44,52,Zone A - Stall Area,Walking,4.1,zone_enter
+00:01:04.48,59,Zone A - Stall Area,Standing,10.8,action_change
+00:01:04.52,70,Zone B - Walkway,Unknown,0.0,zone_enter
+00:01:04.72,70,Zone B - Walkway,Standing,0.2,action_change
+00:01:04.76,64,Zone A - Stall Area,Walking,2.8,zone_exit
+00:01:04.92,60,Zone A - Stall Area,Standing,3.1,action_change
+00:01:04.96,63,None,Walking,0.0,action_change
+00:01:05.04,63,Zone A - Stall Area,Walking,2.5,zone_enter
+00:01:05.28,58,Zone A - Stall Area,Walking,9.7,zone_exit
+00:01:05.60,72,None,Standing,0.0,action_change
+00:01:05.60,59,Zone A - Stall Area,Loitering,12.0,action_change
+00:01:05.64,62,None,Loitering,0.0,action_change
+00:01:05.64,69,None,Walking,0.0,action_change
+00:01:06.12,62,None,Walking,0.0,action_change
+00:01:06.16,59,Zone A - Stall Area,Walking,12.5,action_change
+00:01:06.48,68,Zone A - Stall Area,Standing,0.0,zone_enter
+00:01:06.76,62,None,Loitering,0.0,action_change
+00:01:06.84,72,None,Walking,0.0,action_change
+00:01:07.08,69,None,Standing,0.0,action_change
+00:01:07.12,73,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:07.28,65,Zone A - Stall Area,Loitering,4.7,action_change
+00:01:07.32,73,Zone A - Stall Area,Standing,0.2,action_change
+00:01:07.44,68,Zone A - Stall Area,Walking,1.0,action_change
+00:01:07.48,66,Zone A - Stall Area,Standing,2.8,zone_exit
+00:01:07.52,70,Zone B - Walkway,Standing,3.0,zone_exit
+00:01:07.52,70,Zone A - Stall Area,Standing,0.0,zone_enter
+00:01:07.56,52,Zone A - Stall Area,Walking,5.2,zone_exit
+00:01:07.68,73,Zone A - Stall Area,Standing,0.6,zone_exit
+00:01:07.72,61,None,Walking,0.0,action_change
+00:01:07.76,63,Zone A - Stall Area,Walking,3.2,zone_exit
+00:01:07.80,63,None,Loitering,0.0,action_change
+00:01:08.00,60,Zone A - Stall Area,Standing,6.2,zone_exit
+00:01:08.28,59,Zone A - Stall Area,Walking,12.6,zone_exit
+00:01:08.60,68,Zone A - Stall Area,Walking,2.1,zone_exit
+00:01:08.60,68,Zone B - Walkway,Walking,0.0,zone_enter
+00:01:08.92,63,Zone A - Stall Area,Loitering,3.2,zone_enter
+00:01:09.12,69,None,Loitering,0.0,action_change
+00:01:09.16,63,Zone A - Stall Area,Walking,3.4,action_change
+00:01:09.20,63,Zone A - Stall Area,Walking,3.4,zone_exit
+00:01:09.56,65,Zone A - Stall Area,Loitering,5.0,zone_exit
+00:01:09.76,70,Zone A - Stall Area,Standing,0.2,zone_exit
+00:01:09.80,74,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:09.88,63,Zone A - Stall Area,Walking,3.4,zone_enter
+00:01:10.00,74,Zone A - Stall Area,Standing,0.2,action_change
+00:01:10.56,70,Zone A - Stall Area,Standing,0.2,zone_enter
+00:01:10.56,63,Zone A - Stall Area,Walking,4.1,zone_exit
+00:01:10.60,61,Zone A - Stall Area,Walking,0.0,zone_enter
+00:01:10.64,72,None,Loitering,0.0,action_change
+00:01:10.64,56,None,Standing,0.0,action_change
+00:01:10.68,68,Zone B - Walkway,Walking,0.0,zone_exit
+00:01:11.16,76,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:11.36,76,Zone A - Stall Area,Standing,0.2,action_change
+00:01:11.44,60,None,Walking,0.0,action_change
+00:01:11.60,77,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:11.76,61,Zone A - Stall Area,Standing,1.2,action_change
+00:01:11.76,78,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:11.80,77,Zone A - Stall Area,Standing,0.2,action_change
+00:01:11.96,78,Zone A - Stall Area,Standing,0.2,action_change
+00:01:12.84,79,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:13.00,70,Zone A - Stall Area,Standing,0.6,zone_exit
+00:01:13.04,79,Zone A - Stall Area,Standing,0.2,action_change
+00:01:13.32,70,None,Walking,0.0,action_change
+00:01:13.36,70,Zone A - Stall Area,Walking,0.6,zone_enter
+00:01:13.80,80,None,Standing,0.0,action_change
+00:01:15.68,78,Zone A - Stall Area,Standing,1.9,zone_exit
+00:01:15.72,80,None,Walking,0.0,action_change
+00:01:16.16,82,None,Standing,0.0,action_change
+00:01:16.16,81,None,Standing,0.0,action_change
+00:01:16.28,74,Zone A - Stall Area,Standing,4.4,zone_exit
+00:01:16.48,78,None,Walking,0.0,action_change
+00:01:16.60,63,None,Standing,0.0,action_change
+00:01:16.76,77,Zone A - Stall Area,Loitering,4.9,action_change
+00:01:16.76,76,Zone A - Stall Area,Standing,3.5,zone_exit
+00:01:17.12,79,Zone A - Stall Area,Standing,3.3,zone_exit
+00:01:17.12,83,None,Standing,0.0,action_change
+00:01:17.20,76,Zone A - Stall Area,Standing,3.5,zone_enter
+00:01:17.24,61,Zone A - Stall Area,Standing,4.6,zone_exit
+00:01:17.28,80,None,Standing,0.0,action_change
+00:01:17.44,85,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:17.52,63,None,Loitering,0.0,action_change
+00:01:17.60,79,None,Walking,0.0,action_change
+00:01:17.64,85,Zone A - Stall Area,Standing,0.2,action_change
+00:01:17.64,74,Zone A - Stall Area,Standing,4.4,zone_enter
+00:01:17.84,76,Zone A - Stall Area,Loitering,4.2,action_change
+00:01:17.96,70,Zone A - Stall Area,Standing,5.2,action_change
+00:01:18.24,85,Zone A - Stall Area,Standing,0.8,zone_exit
+00:01:18.36,76,Zone A - Stall Area,Walking,4.7,action_change
+00:01:18.56,74,Zone A - Stall Area,Loitering,5.4,action_change
+00:01:18.80,80,None,Walking,0.0,action_change
+00:01:19.00,63,None,Standing,0.0,action_change
+00:01:19.48,87,Zone A - Stall Area,Unknown,0.0,zone_enter
+00:01:19.60,86,None,Standing,0.0,action_change
+00:01:19.68,87,Zone A - Stall Area,Standing,0.2,action_change
+00:01:19.92,79,None,Standing,0.0,action_change
+00:01:20.04,70,Zone A - Stall Area,Walking,7.3,action_change
+00:01:20.16,74,Zone A - Stall Area,Walking,7.0,action_change
+00:01:20.20,86,None,Walking,0.0,action_change
+00:01:20.48,77,Zone A - Stall Area,Standing,8.6,action_change
+00:01:20.56,79,None,Walking,0.0,action_change
+00:01:20.60,63,None,Loitering,0.0,action_change
+00:01:20.80,74,Zone A - Stall Area,Standing,7.6,action_change
+00:01:20.96,70,Zone A - Stall Area,Standing,8.2,action_change
+00:01:21.04,80,Zone A - Stall Area,Walking,0.0,zone_enter
+00:01:21.08,85,None,Walking,0.0,action_change
+00:01:21.20,77,Zone A - Stall Area,Loitering,9.4,action_change
+00:01:21.20,82,None,Loitering,0.0,action_change
+00:01:21.28,77,Zone A - Stall Area,Loitering,9.4,zone_exit
+00:01:21.28,70,Zone A - Stall Area,Standing,8.5,zone_exit
+00:01:21.28,76,Zone A - Stall Area,Walking,6.9,zone_exit
+00:01:21.28,74,Zone A - Stall Area,Standing,7.9,zone_exit
+00:01:21.28,87,Zone A - Stall Area,Standing,1.8,zone_exit
+00:01:21.28,80,Zone A - Stall Area,Walking,0.2,zone_exit
