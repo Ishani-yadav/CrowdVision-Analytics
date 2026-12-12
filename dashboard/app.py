@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "output"
 
 VIDEO_CANDIDATES = [
+    ROOT / "assets" / "crowdvision_demo.mp4",
+    OUTPUT / "test_video.mp4",
     OUTPUT / "test_video_cropped.mp4",
     OUTPUT / "test_video_dashboard.mp4",
     OUTPUT / "test_video_clean.mp4",
@@ -237,17 +239,14 @@ def find_column(df, names):
 def get_duration(path):
     if path is None:
         return None
+
     try:
-        import cv2
-        cap = cv2.VideoCapture(str(path))
-        fps = cap.get(cv2.CAP_PROP_FPS)
-        frames = cap.get(cv2.CAP_PROP_FRAME_COUNT)
-        cap.release()
-        if fps > 0 and frames > 0:
-            return frames / fps
-    except Exception:
-        pass
-    return None
+        import imageio_ffmpeg
+        _, duration = imageio_ffmpeg.count_frames_and_secs(str(path))
+        return duration if duration > 0 else None
+    except Exception as exc:
+        print(f"Video duration detection failed: {exc}")
+        return None
 
 
 def show_metric(label, value, note):
