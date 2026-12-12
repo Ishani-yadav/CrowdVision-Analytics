@@ -40,17 +40,22 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 
-/* Remove Streamlit's top header and toolbar */
+/* Keep Streamlit header and sidebar controls visible */
 [data-testid="stHeader"] {
     background: transparent !important;
-    height: 0 !important;
+    height: auto !important;
+    visibility: visible !important;
 }
+
 [data-testid="stToolbar"] {
-    display: none !important;
+    display: flex !important;
+    visibility: visible !important;
 }
+
 [data-testid="stDecoration"] {
     display: none !important;
 }
+
 #MainMenu {
     visibility: hidden;
 }
@@ -505,7 +510,7 @@ if page == "Overview":
                 },
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width='stretch')
         else:
             st.info("No event data found.")
 
@@ -540,7 +545,7 @@ if page == "Overview":
             chart_style(fig, 300)
             fig.update_layout(showlegend=False)
 
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width='stretch')
         else:
             st.info("No activity column is available.")
 
@@ -573,7 +578,7 @@ if page == "Overview":
             chart_style(fig, 300)
             fig.update_layout(showlegend=False)
 
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width='stretch')
         else:
             st.info("No person ID data available.")
 
