@@ -7,7 +7,11 @@ The system combines YOLO pose detection, ByteTrack multi-object tracking, ID ass
 
 ## Demo Video
 
-[▶ Watch the CrowdVision Analytics Demo](assets/crowdvision_demo.mp4)
+
+
+https://github.com/user-attachments/assets/ca9723fa-3ef9-4e49-9598-fd9886ad1c12
+
+
 
 ## Project Overview
 
